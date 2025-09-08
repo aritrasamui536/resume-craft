@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume Editor</title>
+    <link rel="stylesheet" href="/getstarted/edit-resume-styles.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <!-- Add your logo here -->
+        </div>
+        <nav>
+            <select id="template-select">
+                <option value="modern">Modern Resume</option>
+                <!-- Add more template options -->
+            </select>
+            <select id="color-select">
+                <option value="default">Default</option>
+                <!-- Add more color options -->
+            </select>
+            <button id="export-btn">EXPORT</button>
+            <button id="import-btn">IMPORT</button>
+            <button id="download-pdf-btn">DOWNLOAD AS PDF</button>
+        </nav>
+    </header>
+    
+    <main>
+        <div class="editor-panel">
+            <h2>Edit Resume</h2>
+            <div class="section-list">
+                <div class="section-item">Basic details</div>
+                <div class="section-item">Skills and expertise</div>
+                <div class="section-item">Education</div>
+                <div class="section-item">Experience</div>
+                <div class="section-item">Activities</div>
+                <div class="section-item">Volunteering</div>
+                <div class="section-item">Awards</div>
+            </div>
+            <button id="reset-btn">RESET ALL EDITS</button>
+        </div>
+        
+        <div class="resume-preview">
+            <!-- This will be populated dynamically -->
+        </div>
+    </main>
+
+    <script src="/getstarted/edit-resume.js"></script>
+</body>
+</html>

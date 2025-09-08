@@ -1,0 +1,55 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #2c3e50;
+    color: white;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav select, nav button {
+    margin-left: 10px;
+}
+
+main {
+    display: flex;
+    height: calc(100vh - 60px);
+}
+
+.editor-panel {
+    width: 300px;
+    background-color: #f0f0f0;
+    padding: 20px;
+    overflow-y: auto;
+}
+
+.section-list {
+    margin-top: 20px;
+}
+
+.section-item {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+    cursor: pointer;
+}
+
+.section-item:hover {
+    background-color: #e0e0e0;
+}
+
+.resume-preview {
+    flex-grow: 1;
+    padding: 20px;
+    overflow-y: auto;
+}
+
+#reset-btn {
+    margin-top: 20px;
+    width: 100%;
+}
